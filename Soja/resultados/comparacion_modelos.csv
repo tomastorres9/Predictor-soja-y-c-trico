@@ -1,0 +1,4 @@
+modelo,f1 (CV),exactitud (prueba),sensibilidad (prueba),f1 (prueba)
+SVM,0.958 ± 0.023,0.902,0.951,0.953
+Random Forest,0.951 ± 0.024,0.902,0.951,0.953
+k-NN,0.935 ± 0.032,0.863,0.925,0.925
